@@ -3,20 +3,17 @@ public class Motorcycle extends Vehicle{
     private  boolean hasSidecar;
 
     Motorcycle(String brand, String model, int year, int maxSpeed, int engineVolume, boolean hasSidecar){
+        super(brand, model, year, maxSpeed);
         this.engineVolume = engineVolume;
         this.hasSidecar = hasSidecar;
-
-        super(brand, model, year, maxSpeed);
     }
 
     @Override
     public void displayInfo(){
-        System.out.println("Марка: " + brand);
-        System.out.println("Модель: " + model);
-        System.out.println("Год выпуска: " + year);
-        System.out.println("Максимальная скорость: " + maxSpeed);
+        super.displayInfo();
         System.out.println("Объем двигателя: " + engineVolume);
         System.out.println("Наличие дополнительной корзинки: " + hasSidecar);
+        System.out.println();
     }
 
     @Override
