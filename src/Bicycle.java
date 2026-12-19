@@ -7,4 +7,19 @@ public class Bicycle extends Vehicle{
         this.numberOfGears = numberOfGears;
         super(brand, model, year, maxSpeed);
     }
+
+    @Override
+    public void displayInfo(){
+        System.out.println("Марка: " + brand);
+        System.out.println("Модель: " + model);
+        System.out.println("Год выпуска: " + year);
+        System.out.println("Максимальная скорость: " + maxSpeed);
+        System.out.println("Количество передач: " + numberOfGears);
+        System.out.println("Наличие корзинки: " + hasBasket);
+    }
+
+    @Override
+    public void move(){
+        System.out.println("Велосипед едет");
+    }
 }
