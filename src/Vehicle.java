@@ -20,5 +20,6 @@ public class Vehicle {
 
     public void move(){
         System.out.println("Движение: транспорт едет");
+        System.out.println();
     }
 }
